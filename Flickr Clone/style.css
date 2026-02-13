@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.top {
+    background-position-y: 60%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    position: absolute;
+    width: 100%;
+}
+
+.vertical {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    color: rgba(255, 255, 255, 0.6);
+    align-items: center;
+}
+
+nav {
+    height: 8.5%;
+    background-color: rgba(0, 0, 0, .25);
+}
+
+
+.logo {
+    height: 20px;
+    width: 20px;
+    position: relative;
+    top: 25px;
+    margin-right: 5px;
+}
+
+.name {
+    height: 70px;
+    width: 70px;
+    margin-right: 4px;
+}
+
+.symbol {
+    display: flex;
+    position: absolute;
+    top: -3px;
+    left: 23px;
+}
+
+
+.connect {
+    display: flex;
+}
+
+.sym {
+    height: 23px;
+    width: 23px;
+    margin: 6px;
+
+}
+
+.symb {
+    height: 34px;
+    background-color: #cecccf;
+    width: 30px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    padding-right: 7px;
+    padding-left: 2px;
+}
+
+.search {
+    display: flex;
+    top: 15px;
+    position: absolute;
+    left: 243px;
+}
+
+input {
+    height: 34px;
+    width: 945px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    background-color: #cecccf;
+    color: #545556;
+    border: none;
+}
+
+.top_nav {
+    justify-content: space-between;
+    padding: 0 20px 5px 20px;
+    align-items: center;
+
+}
+
+.button {
+    height: 32px;
+    padding: 0 20px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 10px;
+    position: absolute;
+    right: 23px;
+    top: 16px;
+
+}
+
+.button:hover,
+.button2:hover {
+    color: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+}
+
+.log {
+    color: white;
+    padding-right: 14px;
+    position: absolute;
+    top: 23px;
+    right: 130px;
+}
+
+.text,
+.faltu {
+    color: white
+}
+
+.faltu {
+    transition-property: background-color;
+    transition-duration: 1s;
+    transition-timing-function: ease;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 168px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.bigtxt {
+    font-size: 51px;
+    font-weight: 600;
+    padding-left: 67px;
+    padding-bottom: 26px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.smalltxt {
+    font-size: 25px;
+    font-weight: 600;
+    padding-left: 24px;
+    margin-bottom: 55px;
+}
+
+.button2 {
+    height: 64px;
+    width: 200px;
+    border: none;
+    font-size: 23px;
+    border-radius: 4px;
+    font-weight: 600;
+    margin-bottom: 131px;
+}
+
+.faltu {
+    line-height: 25px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.faltu1:hover,
+.faltu2:hover {
+    text-decoration: underline;
+}
+
+footer {
+    position: relative;
+    height: 7.5%;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+    display: inline-block;
+}
+
+.extra:hover {
+    color: white;
+}
+
+.extra {
+    padding-top: 1.2rem;
+    font-size: 14px;
+    font-stretch: expanded;
+    cursor: pointer;
+    position: relative;
+    top: -5px;
+    left: -16px;
+}
+
+#Layer_1 {
+    height: 20px;
+    width: 20px;
+    fill: #ffffff99;
+}
+
+#Layer_2 {
+    height: 25px;
+    width: 25px;
+    fill: #ffffff99;
+}
+
+#Layer_3 {
+    height: 45px;
+    width: 45px;
+    fill: #ffffff99;
+    position: absolute;
+    bottom: -20px;
+    right: -30px;
+}

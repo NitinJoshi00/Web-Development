@@ -1,0 +1,118 @@
+* {
+   margin: 0;
+   padding: 0;
+   font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+   text-align: center;
+}
+
+.nav {
+   width: 100%;
+   display: flex;
+   height: 80px;
+   align-items: center;
+   justify-content: space-evenly;
+   background-color: #ffffff;
+   font-size: 17px;
+}
+
+
+.opt1 {
+   display: inline-block;
+   background-image: url(logo.svg);
+   background-repeat: no-repeat;
+   background-position: center;
+   margin-top: 50px;
+   width: 380px;
+   height: 162%;
+}
+
+/** opt 2 **/
+
+.opt2 {
+   display: flex;
+   background-color: #f0f5ff;
+   border: none;
+   border-radius: 6px;
+   width: 30vw;
+   height: 40px;
+   justify-content: center;
+   align-items: center;
+}
+
+.opt2>span {
+   padding: 0 12px;
+}
+
+.opt2>select {
+   width: 100%;
+   border: none;
+   outline: none;
+   background-color: #f0f5ff;
+   font-size: 1.1rem;
+   text-align: left;
+}
+
+/* opt 3,4, 5, 6 */
+
+.opt3,
+.opt5,
+.opt4,
+.opt6, 
+.opt7 {
+   display: flex;
+   gap: 8px;
+   justify-content: center;
+   align-items: center;
+   padding: 5px 10px;
+   border-radius: 8px;
+}
+
+.opt4{
+   font-weight: 800;
+   background-color: rgb(154, 174, 167);
+}
+
+.ulta {
+   position: relative;
+   top: 2.5px;
+
+}
+
+/* genre */
+
+
+
+
+/* hovering effects */
+
+
+.opt3:hover {
+   filter: invert(1);
+   background-color: #d5aa1a;
+   cursor: pointer;
+}
+
+.ulta {
+   transition: transform 0.5s ease;
+}
+
+.opt3:hover .ulta {
+   transform: rotate(180deg) translateY(3px);
+   transition: transform 0.5s ease;
+}
+
+
+.opt2>input:focus::placeholder {
+   color: transparent;
+}
+
+
+
+
+
+#map {
+   width: 100%;
+   height: 600px;
+   margin: 0 auto -50px auto;
+   /* 50px gap at bottom */
+}

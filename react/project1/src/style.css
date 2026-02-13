@@ -1,0 +1,19 @@
+.heading{
+    color: rgb(39, 103, 56);
+    background-color: red;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 50%;
+}
+
+
+.btn{
+    border : none; 
+    background-color: beige;
+    padding: 10px;
+    border-color:  ;
+}
+
+.btn:hover{
+    /* background-color: blue; */
+}
